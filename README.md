@@ -1,0 +1,36 @@
+# NuAnda
+
+**Desarrollo web, apps y software a medida, SEO y GEO. En internet desde 2001.**
+
+NuAnda (NuAnda SEO Consulting S.L.) diseña y programa webs, apps para Android e iPhone y software a medida, y posiciona empresas en Google y en los asistentes de inteligencia artificial.
+
+🌐 [nuanda.es](https://nuanda.es) · ✉️ admin@nuanda.es · 📍 Sant Julià de Vilatorta (Barcelona)
+
+En catalán e italiano: [nuanda2.com](https://nuanda2.com)
+
+## Programas NuAnda
+
+| Programa | Para qué sirve | Sistemas |
+|---|---|---|
+| [NuAnda Sitemap](https://nuanda.es/software/nuanda-sitemap/) | Genera la sitemap XML como Google, la compara con la de tu web, la sube con copia de seguridad y revisa el llms.txt y la preparación para la IA. | Windows, macOS |
+| [NuAnda Perspicua](https://nuanda.es/software/nuanda-perspicua/) | Cómo van tus webs en Google, con los datos oficiales de Search Console. | Windows, macOS, Android |
+| [NuAnda Ordo](https://nuanda.es/software/nuanda-ordo/) | Posiciones en Google ciudad por ciudad y por dispositivo. | Windows, Android |
+| [NuAnda Orbita](https://nuanda.es/software/nuanda-orbita/) | Editor de páginas web con SFTP y FTPS integrado. | Windows, macOS |
+| [NuAnda Communio](https://nuanda.es/software/nuanda-communio/) | Programa las publicaciones de las redes sociales desde un solo calendario. | Windows, macOS, Web |
+| [NuAnda Bridge](https://nuanda.es/software/nuanda-bridge/) | Deja trabajar a un asistente de IA con el hosting y la base de datos de tus webs sin darle las contraseñas. | Windows |
+| [Control de URL y Dominios](https://nuanda.es/software/control-url-dominios/) | Comprueba redirecciones, HTTPS, cabeceras de seguridad y DNS de una URL o de un dominio. | Windows, macOS, Android, iPhone |
+| [UtyPython](https://nuanda.es/software/utypython/) | Convierte una herramienta hecha en Python en un programa que se instala sin tener Python. | Windows |
+| [NuAnda Gestión](https://nuanda.es/software/nuanda-gestion/) | Facturación y contabilidad en un solo programa. | Windows, macOS, Android, iPhone |
+
+Casi todos se pueden **probar gratis 3 días**: en la página de cada programa dejas tu correo y te enviamos el enlace de descarga y el código.
+
+## Servicios
+
+- [Diseño y desarrollo web](https://nuanda.es/diseno-web/) y [apps para empresas](https://nuanda.es/desarrollo-apps/)
+- [Software a medida](https://nuanda.es/software-a-medida/)
+- [Posicionamiento SEO](https://nuanda.es/posicionamiento-seo/) y [GEO, posicionamiento en IA](https://nuanda.es/geo-posicionamiento-ia/)
+- [Ciberseguridad para empresas](https://nuanda.es/ciberseguridad-empresas/)
+
+---
+
+© NuAnda SEO Consulting S.L.
