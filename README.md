@@ -14,6 +14,7 @@ En catalán e italiano: [nuanda2.com](https://nuanda2.com)
 |---|---|---|
 | [NuAnda Vigil](https://nuanda.es/software/nuanda-vigil/) | Escáner de vulnerabilidades web para profesionales: revisa las defensas de tus sitios y las pone a prueba, siempre con autorización. | Windows, macOS |
 | [NuAnda Custos](https://nuanda.es/software/nuanda-custos/) | Detector de phishing y facturas falsas para Outlook: te explica el riesgo antes de pagar. | Windows, macOS, Android, Web |
+| [NuAnda Epistula](https://nuanda.es/software/nuanda-epistula/) | Asistente de IA para Outlook: resume los correos y prepara las respuestas, que siempre revisas tú. | Windows, macOS, Web |
 | [NuAnda Sitemap](https://nuanda.es/software/nuanda-sitemap/) | Genera la sitemap XML como Google, la compara con la de tu web, la sube con copia de seguridad y revisa el llms.txt y la preparación para la IA. | Windows, macOS |
 | [NuAnda Perspicua](https://nuanda.es/software/nuanda-perspicua/) | Cómo van tus webs en Google, con los datos oficiales de Search Console. | Windows, macOS, Android |
 | [NuAnda Ordo](https://nuanda.es/software/nuanda-ordo/) | Posiciones en Google ciudad por ciudad y por dispositivo. | Windows, macOS, Android |
