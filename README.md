@@ -23,7 +23,7 @@ En catalán e italiano: [nuanda2.com](https://nuanda2.com)
 | [NuAnda Tempus](https://nuanda.es/software/nuanda-tempus/) | Control de horas por cliente, con cronómetro, bolsas de horas e informes. | Windows, macOS, Android |
 | [NuAnda Workspace](https://nuanda.es/software/nuanda-workspace/) | Una mesa para cada cliente, con sus webs, programas, carpetas, archivos y notas. | Windows, macOS |
 | [NuAnda Communio](https://nuanda.es/software/nuanda-communio/) | Programa las publicaciones de las redes sociales desde un solo calendario. Todavía no está a la venta. | Windows, macOS, Web |
-| [NuAnda Bridge](https://nuanda.es/software/nuanda-bridge/) | Deja trabajar a un asistente de IA con el hosting y la base de datos de tus webs sin darle las contraseñas. | Windows |
+| [NuAnda Bridge](https://nuanda.es/software/nuanda-bridge/) | Deja trabajar a un asistente de IA con el hosting y la base de datos de tus webs sin darle las contraseñas. | Windows, macOS |
 | [Control de URL y Dominios](https://nuanda.es/software/control-url-dominios/) | Comprueba redirecciones, HTTPS, cabeceras de seguridad y DNS de una URL o de un dominio. | Windows, macOS, Android, iPhone |
 | [NuAnda UtyPython](https://nuanda.es/software/utypython/) | Convierte una herramienta hecha en Python en un programa que se instala sin tener Python. | Windows, macOS |
 | [NuAnda Gestión](https://nuanda.es/software/nuanda-gestion/) | Facturación y contabilidad en un solo programa. | Windows, macOS, Android, iPhone |
